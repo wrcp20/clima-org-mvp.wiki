@@ -1,1 +1,9 @@
-Welcome to the clima-org-mvp wiki!
+# Clima Organizacional MVP — Wiki
+
+Documentación interna del sistema de análisis de clima organizacional y detección de burnout.
+
+## Páginas
+
+- [[Guía-de-Administrador]] — cómo crear campañas, generar tokens y leer alertas
+- [[Instrumento-MBI]] — descripción del instrumento, subescalas y thresholds
+- [[Arquitectura]] — stack técnico, modelos de datos y flujo de la aplicación
